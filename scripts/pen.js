@@ -19,7 +19,7 @@ export const pen = () => {
     let [at, shapes] = [0, ''];
     for (const letter of text) {
       const [advance, outline] = letters[font][letter];
-      const id = `${font[0]}${letter.codePointAt(0)}`;
+      const id = `${font.slice(0, 3)}${letter.codePointAt(0)}`;
       if (outline) {
         glyphs.set(id, `<path id="${id}" d="${outline}"/>`);
         shapes += `<use href="#${id}" x="${Math.round(at)}"/>`;
