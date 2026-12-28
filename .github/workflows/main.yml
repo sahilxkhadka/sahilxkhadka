@@ -1,4 +1,4 @@
-name: Draw the profile pictures
+name: Draw the readme
 
 on:
   schedule: # twice a day, just before 6 in the morning and evening in Kathmandu
@@ -14,21 +14,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      # The mountain range in the banner
-      - run: node scripts/range.js ${{ github.repository_owner }} dist
+      - run: node scripts/draw.js ${{ github.repository_owner }} dist
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
-      # The snake
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?color_snake=#c81e4a&color_dots=#e8ebf7,#c3ccf2,#8f9ee3,#5c6fd0,#323f96
-            dist/snake-dark.svg?color_snake=#ff8ba6&color_dots=#1a2048,#2f3a80,#4a5cc0,#7f92f0,#c9d2ff
-            dist/github-contribution-grid-snake.svg
-
-      # Both go to the branch "output", which the readme shows them from
+      # The pictures go to the branch "output", and the readme shows them from there
       - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
