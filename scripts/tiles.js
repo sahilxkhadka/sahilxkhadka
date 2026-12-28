@@ -1,4 +1,4 @@
-// The grid under the trek: one small living scene for each product, each its own picture so that each can be a link.
+// The grid under the lake: one small living scene for each product, each its own picture so that each can be a link.
 
 import { readFile } from 'node:fs/promises';
 import { dice, gradient, n, pen, picture, width } from './pen.js';
