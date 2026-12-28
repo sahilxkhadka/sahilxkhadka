@@ -2,7 +2,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-narrow-night.svg" />
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-narrow-day.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-wide-night.svg" />
-  <img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-wide-day.svg" width="100%" alt="Sahil Khadka, software engineer in Kathmandu, Nepal. The name stands behind the snowy ridge above Gosaikunda lake." />
+  <img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-wide-day.svg" width="100%" alt="Sahil Khadka, software engineer in Kathmandu, Nepal. A trek at Gosaikunda, from the lake to the summit with the name behind it. By the lake, billboards show client work: FitApp, RentalBux, Peeringo, ConsultMarg, IELTS Test Nepal and ZippyPlan. The camps on the way up are jobs: CodeDropsTech from intern to front-end developer, 2022 to 2023. Yoddhalab, leading a team of eight, 2023 to 2024. CodeDropsTech as lead front-end developer, 2025. Sterling Wells Nepal as senior associate, 2026. Fitappio as freelance senior front-end developer, 2025 to now." />
 </picture></a></p>
 
 I build fast, reliable web products, mostly with React and TypeScript. Right now I'm a freelance senior front-end developer at Fitappio, where I work on real-time chat, data visualization and performance for a fitness coaching platform. Before that I led front-end teams of six and eight.
@@ -31,18 +31,8 @@ The code is open: [wander-chats](https://github.com/sahilxkhadka/wander-chats) Â
 | [Wander Picks](https://picks.wanderpx.com) | Gaming gear and tech reviews with prices in Nepal | Next.js, TypeScript |
 | [Tea Brikshya](https://tea-brikshya.vercel.app) | A bamboo courtyard cafe in Lalitpur | React, Tailwind CSS, Motion |
 
-### Where I've worked
-
-| Company | Role | When |
-| :-- | :-- | :-- |
-| **Fitappio** | Senior front-end developer, freelance | Aug 2025 to now |
-| **Sterling Wells Nepal** | Senior associate | Feb to Aug 2026 |
-| **CodeDropsTech** | Lead front-end developer | Aug to Dec 2025 |
-| **Yoddhalab** | Front-end developer, leading a team of eight | Dec 2023 to Aug 2024 |
-| **CodeDropsTech** | Front-end developer, first as an intern | Oct 2022 to Dec 2023 |
-
 ### About the lake
 
-That is Gosaikunda, 4,380 metres up, from a photo of my trek in October 2025. Everything that moves in it is SVG and CSS. In the dark theme it is night, and there is an extra star for every day I contributed on GitHub in the past year, redrawn twice a day by [an action](.github/workflows/main.yml).
+That is Gosaikunda, 4,380 metres up, from a photo of my trek in October 2025. The billboards, tents and trekker are 3D renders, and everything that moves is SVG and CSS. In the dark theme it is night, with an extra star for every day I contributed on GitHub in the past year, redrawn twice a day by [an action](.github/workflows/main.yml).
 
 Off the clock, I'm on [Goodreads](https://www.goodreads.com/user/show/184758693-sahil-khadka) and [TikTok](https://www.tiktok.com/@sahilxkhadka). You can also [buy me a momo](https://buymemomo.com/sahilixkhadka).

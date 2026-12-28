@@ -22,7 +22,7 @@ const days = data.user.contributionsCollection.contributionCalendar.weeks.flatMa
 
 await mkdir(folder, { recursive: true });
 const save = (name, svg) => writeFile(`${folder}/${name}.svg`, svg);
-for (const time of ['night', 'day']) for (const layout of ['wide', 'narrow']) await save(`hero-${layout}-${time}`, await hero(days, time, layout));
+for (const time of ['night', 'day']) for (const layout of ['wide', 'phone']) await save(`hero-${layout === 'wide' ? layout : 'narrow'}-${time}`, await hero(days, time, layout));
 const [dark, light] = [tiles('dark'), tiles('light')];
 for (const name of ['valley', 'snow', 'crowd', 'home']) await save(name, dark[name]);
 for (const name of ['tools', 'terminal']) await Promise.all([save(`${name}-dark`, dark[name]), save(`${name}-light`, light[name])]);
