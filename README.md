@@ -2,10 +2,10 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-narrow-night.svg" />
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-narrow-day.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-wide-night.svg" />
-  <img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-wide-day.svg" width="100%" alt="Sahil Khadka, software engineer in Kathmandu, Nepal. A trek at Gosaikunda, from the lake to the summit with the name behind it. By the lake, billboards show client work: FitApp, RentalBux and ConsultMarg. The camps on the way up are jobs: CodeDropsTech from intern to front-end developer, 2022 to 2023. Yoddhalab, leading a team of eight, 2023 to 2024. CodeDropsTech as lead front-end developer, 2025. Sterling Wells Nepal as senior associate, 2026. Fitappio as freelance senior front-end developer, 2025 to now." />
+  <img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/hero-wide-day.svg" width="100%" alt="Sahil Khadka, software engineer in Kathmandu, Nepal. A trek at Gosaikunda, from the lake to the summit with the name behind it. By the lake, billboards show client work: FitApp, RentalBux and ConsultMarg. The camps on the way up are companies: CodeDropsTech, Yoddhalab, Sterling Wells Nepal and Fitappio." />
 </picture></a></p>
 
-I build fast, reliable web products, mostly with React and TypeScript. Right now I'm a freelance senior front-end developer at Fitappio, where I work on real-time chat, data visualization and performance for a fitness coaching platform. Before that I led front-end teams of six and eight.
+Software engineer with 4+ years of building web products for teams around the world, from real-time SaaS platforms to design systems. I've led teams of up to eight and shipped features end to end.
 
 **[Portfolio](https://www.sahilkhadka.com.np)** · **[Résumé](https://www.sahilkhadka.com.np/sahil-resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sahil-khadka)** · **[Writing](https://www.sahilkhadka.com.np/writing)** · **[X](https://x.com/sahilkhadka15)**
 
@@ -17,19 +17,16 @@ I build fast, reliable web products, mostly with React and TypeScript. Right now
 
 The code is open: [wander-chats](https://github.com/sahilxkhadka/wander-chats) · [wander-jobs](https://github.com/sahilxkhadka/wander-jobs) · [wander-ghar](https://github.com/sahilxkhadka/wander-ghar) · [git-mates](https://github.com/sahilxkhadka/git-mates)
 
-### Products I've worked on
+### Selected work
 
-| | What it is | Built with |
-| :-- | :-- | :-- |
-| [FitApp](https://fitapp.io) | Coaching platform with training plans, real-time chat and payments | React, Stripe |
-| [RentalBux](https://rentalbux.com) | Tax software for UK landlords and the self-employed | React, TypeScript |
-| [Peeringo](https://peeringo.com) | Cloud phone system for global teams, with calls and SMS in the browser | React, Twilio, Tauri |
-| [ConsultMarg](https://consultmarg.com) | Runs an education consultancy, from first inquiry to visa grant | Next.js, TypeScript |
-| [IELTS Test Nepal](https://www.ieltstestnepal.com) | Mock tests on screen, with instant scores | Next.js, Firebase |
-| [ZippyPlan](https://zippyplan.com) | Online appointment scheduling | React, Redux |
-| [KickBoard](https://kickboard-eight.vercel.app) | Polls, lineups and fees for futsal squads | Next.js, PostgreSQL |
-| [Wander Picks](https://picks.wanderpx.com) | Gaming gear and tech reviews with prices in Nepal | Next.js, TypeScript |
-| [Tea Brikshya](https://tea-brikshya.vercel.app) | A bamboo courtyard cafe in Lalitpur | React, Tailwind CSS, Motion |
+<a href="https://fitapp.io"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-fitapp-phone-dark.svg" /><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-fitapp-phone-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-fitapp-wide-dark.svg" /><img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-fitapp-wide-light.svg" alt="FitApp, a coaching platform" /></picture></a>
+<a href="https://rentalbux.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-rentalbux-phone-dark.svg" /><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-rentalbux-phone-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-rentalbux-wide-dark.svg" /><img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-rentalbux-wide-light.svg" alt="RentalBux, UK tax software" /></picture></a>
+<a href="https://peeringo.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-peeringo-phone-dark.svg" /><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-peeringo-phone-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-peeringo-wide-dark.svg" /><img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-peeringo-wide-light.svg" alt="Peeringo, a cloud phone system" /></picture></a>
+<a href="https://consultmarg.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-consultmarg-phone-dark.svg" /><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-consultmarg-phone-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-consultmarg-wide-dark.svg" /><img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-consultmarg-wide-light.svg" alt="ConsultMarg, for education consultancies" /></picture></a>
+<a href="https://www.ieltstestnepal.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-ielts-phone-dark.svg" /><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-ielts-phone-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-ielts-wide-dark.svg" /><img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-ielts-wide-light.svg" alt="IELTS Test Nepal, mock tests online" /></picture></a>
+<a href="https://zippyplan.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-zippyplan-phone-dark.svg" /><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-zippyplan-phone-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-zippyplan-wide-dark.svg" /><img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/work-zippyplan-wide-light.svg" alt="ZippyPlan, appointment scheduling" /></picture></a>
+
+Also live: [Wander Picks](https://picks.wanderpx.com) · [KickBoard](https://kickboard-eight.vercel.app) · [Tea Brikshya](https://tea-brikshya.vercel.app)
 
 ### About the lake
 

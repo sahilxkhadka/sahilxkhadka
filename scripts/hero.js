@@ -6,26 +6,20 @@ import { readFile } from 'node:fs/promises';
 import { dice, gradient, n, pen, picture, width } from './pen.js';
 
 const places = JSON.parse(await readFile(new URL('../assets/gosaikunda/places.json', import.meta.url)));
-const jobs = [
-  ['Fitappio', 'Senior front-end, freelance', '2025 to now'],
-  ['Sterling Wells Nepal', 'Senior associate', '2026'],
-  ['CodeDropsTech', 'Lead front-end developer', '2025'],
-  ['Yoddhalab', 'Led a team of eight', '2023 to 2024'],
-  ['CodeDropsTech', 'Intern to front-end', '2022 to 2023'],
-];
+const companies = ['Fitappio', 'Sterling Wells Nepal', 'Yoddhalab', 'CodeDropsTech']; // from the top camp down
 const layouts = {
   // name: one entry a line, with its baseline. cards: where the text of each camp goes.
   // clouds: [picture, x, y, scale, how far it drifts, seconds, in front of the name]
   wide: {
-    name: [['Sahil Khadka', 468]], side: 56, line: 38, big: 31, small: 24,
-    cards: [[950, 556], [150, 640], [1172, 738], [300, 850], [700, 1070]],
+    name: [['Sahil Khadka', 468]], side: 56, line: 38, big: 31,
+    cards: [[980, 584], [190, 676], [440, 876], [830, 1056]],
     clouds: [[0, -170, 70, 1.15, 90, 90, 0], [1, 1200, 300, 1, -90, 80, 0], [2, 980, 40, 1.3, 140, 100, 0], [1, 260, 380, 0.75, 110, 70, 1]],
     mist: [[1, -300, 860, 1.7, 420, 80, 0.14], [1, 900, 960, 1.6, -320, 95, 0.12]],
     trail: [[520, 2096], [566, 1990], [580, 1880], [760, 1836], [1120, 1846], [1240, 1800], [1390, 1752], [1424, 1650], [1412, 1590], [1450, 1540], [1560, 1500], [1720, 1430], [1760, 1330], [1690, 1262], [1520, 1240], [1360, 1190], [1206, 1106], [1000, 1040], [800, 928], [940, 850], [1086, 806], [860, 770], [656, 724], [760, 680], [856, 632], [800, 540], [730, 440], [690, 338]],
   },
   phone: {
-    name: [['Sahil', 364], ['Khadka', 676]], side: 46, line: 44, big: 41, small: 33,
-    cards: [[30, 850], [500, 1034], [30, 1160], [600, 1290], [30, 1400]],
+    name: [['Sahil', 364], ['Khadka', 676]], side: 46, line: 44, big: 41,
+    cards: [[716, 884], [530, 1048], [110, 1306], [120, 1476]],
     clouds: [[0, -260, 170, 1, 80, 90, 0], [1, 640, 380, 0.9, -90, 80, 0], [2, 660, 40, 1.4, 90, 100, 0], [1, -200, 540, 0.8, 120, 70, 1]],
     mist: [[1, -300, 1150, 1.5, 420, 80, 0.14]],
     trail: [[640, 2340], [600, 2250], [540, 2130], [520, 2040], [700, 2070], [960, 2010], [1040, 1900], [1040, 1540], [900, 1500], [576, 1508], [500, 1440], [552, 1384], [600, 1320], [546, 1276], [480, 1190], [432, 1118], [520, 1030], [616, 956], [580, 800], [520, 680], [500, 588]],
@@ -39,7 +33,7 @@ const curve = points => points.map(([x, y], i) => {
 }).join('');
 
 export const hero = async (days, time, layout) => {
-  const { name, side, line, big, small, cards, clouds, mist, trail } = layouts[layout];
+  const { name, side, line, big, cards, clouds, mist, trail } = layouts[layout];
   const { W, H, land: landY, sky: skyH, summit: [sx, sy], lake, boards, boardsTop, camps, tentsTop, tentsH } = places[layout];
   const [night, wide] = [time === 'night', layout === 'wide'];
   const { words, glyphs } = pen();
@@ -69,18 +63,17 @@ export const hero = async (days, time, layout) => {
     return `<ellipse class="glint" style="animation-delay:-${n(random() * 5)}s;animation-duration:${n(2.4 + random() * 3)}s" cx="${n(lx[0] + (right - lx[0]) * (0.08 + 0.84 * random()))}" cy="${n(ly[0] + (ly[1] - ly[0]) * t)}" rx="${n(1.4 + 2.4 * t)}" ry="${n(0.6 + 0.8 * t)}"/>`;
   }).join('');
 
-  const texts = jobs.map(([where, what, when], i) => {
+  const texts = companies.map((company, i) => {
     const [x, y] = cards[i];
     const [tx, base, size] = camps[i];
     const ty = base - size * 0.2;
-    const long = Math.max(width(where, big, 'title', -18), width(what, small), width(when, small)) + 52;
-    const high = big + small * 2 + 58;
-    if (x + long > W - 12) throw new Error(`The card of ${where} is ${Math.ceil(x + long - W + 12)} too wide`);
-    const [px, py] = [tx < x ? x : x + long, Math.min(Math.max(ty, y + 30), y + high - 30)];
+    const [long, high] = [width(company, big, 'title', -18) + big * 1.6, big * 1.95];
+    if (x + long > W - 12) throw new Error(`The card of ${company} is ${Math.ceil(x + long - W + 12)} too wide`);
+    const [px, py] = [tx < x ? x : x + long, Math.min(Math.max(ty, y + high / 2 - 6), y + high / 2 + 6)];
     const reach = size * 0.62 * Math.sign(px - tx);
     return `<g class="card" style="animation-delay:${n(1.1 + i * 0.16)}s"><path d="M${n(px)} ${n(py)}L${n(tx + reach)} ${n(ty)}" stroke="#fff" stroke-opacity=".8" stroke-width="2.4"/><circle cx="${n(tx + reach)}" cy="${n(ty)}" r="4.5" fill="#fff"/>
-<rect x="${x}" y="${y}" width="${n(long)}" height="${high}" rx="20" fill="#0a101d" fill-opacity="${night ? 0.72 : 0.7}" stroke="#fff" stroke-opacity=".24" stroke-width="1.6"/>
-${words(where, { x: x + 26, y: y + 18 + big * 0.86, size: big, font: 'title' })}${words(what, { x: x + 26, y: y + 29 + big + small * 0.8, size: small, fill: '#dbe3f1' })}${words(when, { x: x + 26, y: y + 38 + big + small * 1.8, size: small, fill: '#ffb57f' })}</g>`;
+<rect x="${x}" y="${y}" width="${n(long)}" height="${n(high)}" rx="${n(high / 2)}" fill="#0a101d" fill-opacity="${night ? 0.72 : 0.7}" stroke="#fff" stroke-opacity=".24" stroke-width="1.6"/>
+${words(company, { x: x + big * 0.8, y: y + high / 2 + big * 0.35, size: big, font: 'title' })}</g>`;
   }).join('\n');
 
   // Prayer flags, tied to the posts of the billboards and to the summit.

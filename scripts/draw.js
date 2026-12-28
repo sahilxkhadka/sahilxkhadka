@@ -6,6 +6,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { hero } from './hero.js';
 import { tiles } from './tiles.js';
+import { work } from './work.js';
 
 const [user, folder] = process.argv.slice(2);
 
@@ -26,4 +27,5 @@ for (const time of ['night', 'day']) for (const layout of ['wide', 'phone']) awa
 const [dark, light] = [tiles('dark'), tiles('light')];
 for (const name of ['valley', 'snow', 'crowd', 'home']) await save(name, dark[name]);
 for (const name of ['tools', 'terminal']) await Promise.all([save(`${name}-dark`, dark[name]), save(`${name}-light`, light[name])]);
-console.log(`Drew the lake under ${days.filter(Boolean).length} stars, and the grid`);
+for (const [name, svg] of Object.entries({ ...work('dark'), ...work('light') })) await save(name, svg);
+console.log(`Drew the lake under ${days.filter(Boolean).length} stars, the grid and the work`);
