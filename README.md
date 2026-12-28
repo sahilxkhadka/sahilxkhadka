@@ -1,9 +1,9 @@
-<a href="https://www.sahilkhadka.com.np"><picture>
+<p><a href="https://www.sahilkhadka.com.np"><picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/trek-narrow-night.svg" />
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/trek-narrow-day.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/trek-wide-night.svg" />
   <img src="https://raw.githubusercontent.com/sahilxkhadka/sahilxkhadka/output/trek-wide-day.svg" width="100%" alt="Sahil Khadka, software engineer in Kathmandu, Nepal. A trek from a lake to a summit. In the valley, billboards show client work: FitApp, RentalBux, Peeringo, ConsultMarg, IELTS Test Nepal and ZippyPlan. The camps on the way up are jobs: CodeDropsTech from intern to front-end developer, 2022 to 2023. Yoddhalab, leading a team of eight, 2023 to 2024. CodeDropsTech as lead front-end developer, 2025. Sterling Wells Nepal as senior associate, 2026. Fitappio as freelance senior front-end developer, 2025 to now." />
-</picture></a>
+</picture></a></p>
 
 I build fast, reliable web products, mostly with React and TypeScript. Right now I'm a freelance senior front-end developer at Fitappio, where I work on real-time chat, data visualization and performance for a fitness coaching platform. Before that I led front-end teams of six and eight.
 
