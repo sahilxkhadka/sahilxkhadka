@@ -5,6 +5,9 @@ import { dice, gradient, n, pen, picture, width } from './pen.js';
 
 const icons = JSON.parse(await readFile(new URL('icons.json', import.meta.url)));
 const pictures = Object.fromEntries(await Promise.all(['valley', 'crowd', 'home-day', 'home-night'].map(async name => [name, await picture(name)])));
+// The five of Wander Pets: how many pictures each has in its strip, how long they take, and whether they go round or back and forth
+const dogs = [['rusty', 11, 1.5], ['bodhi', 13, 1.8, true], ['shadow', 10, 2.4], ['toffee', 10, 1.4], ['tiger', 9, 2.2]];
+for (const [name] of dogs) pictures[name] = await picture(`pets/${name}`);
 const colors = {
   dark: { tile: '#131a24', edge: '#2b3442', ink: '#f0f3f6', soft: '#9aa4b2', glow: '#ff8a5c', chip: '#1d2633' },
   light: { tile: '#f4f6f9', edge: '#d5dce4', ink: '#1a2029', soft: '#5b6675', glow: '#d9431e', chip: '#ffffff' },
@@ -69,6 +72,17 @@ ${label(w, h, 'Wander Jobs', 'Your tech job in 2032', '#1f1238', '#3d1522')}`;
     return `<g class="near"><image href="${pictures['home-day']}" width="${w}" height="${h}" ${fit}/><image class="dark" href="${pictures['home-night']}" width="${w}" height="${h}" ${fit}/></g>${caption(w, h, 'Wander Ghar', 'A 3D walk home for Tihar')}`;
   };
 
+  // The dogs of Wander Pets, each doing its trick at home.
+  const pets = (w, h) => {
+    const [step, tall] = [w / dogs.length, (w / dogs.length) * 1.19];
+    const frames = dogs.map(([name, count, time, round], i) => {
+      const end = -(round ? count : count - 1) * tall;
+      css.push(`.${name}{animation:${name} ${time}s steps(${count}${round ? '' : ',jump-none'}) infinite${round ? '' : ' alternate'}}@keyframes ${name}{to{transform:translateY(${n(end)}px)}}`);
+      return `<svg x="${n(i * step)}" width="${n(step + 0.5)}" height="${n(tall)}"><image class="${name}" href="${pictures[name]}" width="${n(step + 0.5)}" height="${n(tall * count)}" preserveAspectRatio="none"/></svg>`;
+    }).join('');
+    return `${frames}<rect y="${h - 300}" width="${w}" height="300" fill="url(#dusk)"/>${label(w, h, 'Wander Pets', 'Five lifelike dogs for React, Chrome and VS Code')}`;
+  };
+
   // Typing the command that gets the snow.
   const terminal = (w, h) => {
     const line = 'npm i wander-snow';
@@ -106,7 +120,7 @@ ${words('What I build with', { x: 40, y: h - 44, size: 54, font: 'title', fill: 
   };
 
 
-  const scenes = { valley: [1000, 600, '#0d1512', valley], snow: [680, 600, '#111a45', snow], crowd: [680, 560, '#ff4f2d', crowd], home: [1000, 560, '#10131c', home], tools: [1000, 460, color.tile, tools], terminal: [680, 460, color.tile, terminal] };
+  const scenes = { valley: [1000, 600, '#0d1512', valley], snow: [680, 600, '#111a45', snow], crowd: [680, 560, '#ff4f2d', crowd], home: [1000, 560, '#10131c', home], pets: [1690, 545, '#070b12', pets], tools: [1000, 460, color.tile, tools], terminal: [680, 460, color.tile, terminal] };
   for (const [name, [w, h, fill, scene]] of Object.entries(scenes)) {
     css = [];
     ({ words, glyphs } = pen());
